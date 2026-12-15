@@ -4893,6 +4893,20 @@
         "vitest": "5.0.5",
       },
     },
+    "packages/pieces/community/internetdata": {
+      "name": "@activepieces/piece-internetdata",
+      "version": "0.0.1",
+      "dependencies": {
+        "@activepieces/core-piece-types": "workspace:*",
+        "@activepieces/core-utils": "workspace:*",
+        "@activepieces/pieces-common": "workspace:*",
+        "@activepieces/pieces-framework": "workspace:*",
+      },
+      "devDependencies": {
+        "tslib": "2.6.2",
+        "vitest": "5.0.5",
+      },
+    },
     "packages/pieces/community/intruder": {
       "name": "@activepieces/piece-intruder",
       "version": "0.1.5",
@@ -12377,6 +12391,8 @@
     "@activepieces/piece-instasent": ["@activepieces/piece-instasent@workspace:packages/pieces/community/instasent"],
 
     "@activepieces/piece-intercom": ["@activepieces/piece-intercom@workspace:packages/pieces/community/intercom"],
+
+    "@activepieces/piece-internetdata": ["@activepieces/piece-internetdata@workspace:packages/pieces/community/internetdata"],
 
     "@activepieces/piece-intruder": ["@activepieces/piece-intruder@workspace:packages/pieces/community/intruder"],
 

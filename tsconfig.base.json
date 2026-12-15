@@ -725,6 +725,9 @@
       "@activepieces/piece-intercom": [
         "packages/pieces/community/intercom/src/index.ts"
       ],
+      "@activepieces/piece-internetdata": [
+        "packages/pieces/community/internetdata/src/index.ts"
+      ],
       "@activepieces/piece-invoiceninja": [
         "packages/pieces/community/invoiceninja/src/index.ts"
       ],

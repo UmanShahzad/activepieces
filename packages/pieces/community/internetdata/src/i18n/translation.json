@@ -1,0 +1,20 @@
+{
+  "Look up an IP address's location, network and ASN, company, abuse contact and VPN, proxy, Tor and hosting flags, and look up an AS or a domain.": "Look up an IP address's location, network and ASN, company, abuse contact and VPN, proxy, Tor and hosting flags, and look up an AS or a domain.",
+  "Create an account at https://app.internetdata.io and copy an API key from it. A free key, with no card, answers an address's country, network and ASN, Tor, relays and anycast.\n\nA paid plan, at the volume you need, adds VPNs, proxies, hosting, the company and the abuse contact: https://internetdata.io/pricing": "Create an account at https://app.internetdata.io and copy an API key from it. A free key, with no card, answers an address's country, network and ASN, Tor, relays and anycast.\n\nA paid plan, at the volume you need, adds VPNs, proxies, hosting, the company and the abuse contact: https://internetdata.io/pricing",
+  "Lookup IP": "Lookup IP",
+  "Looks up an IP address: where it is, its network and ASN, the company behind it, its abuse contact, and whether it's a VPN, proxy, Tor or hosting address.": "Looks up an IP address: where it is, its network and ASN, the company behind it, its abuse contact, and whether it's a VPN, proxy, Tor or hosting address.",
+  "IP Address": "IP Address",
+  "The IPv4 or IPv6 address to look up.": "The IPv4 or IPv6 address to look up.",
+  "Lookup IPs": "Lookup IPs",
+  "Looks up to 1000 IP addresses in one call. Needs a key on a paid plan.": "Looks up to 1000 IP addresses in one call. Needs a key on a paid plan.",
+  "IP Addresses": "IP Addresses",
+  "The addresses to look up, at most 1000. Duplicates are looked up once.": "The addresses to look up, at most 1000. Duplicates are looked up once.",
+  "Lookup ASN": "Lookup ASN",
+  "Looks up an autonomous system by its number: its name, country, registry, allocation date and domain.": "Looks up an autonomous system by its number: its name, country, registry, allocation date and domain.",
+  "AS Number": "AS Number",
+  "The AS number, as AS15169 or 15169.": "The AS number, as AS15169 or 15169.",
+  "Lookup Domain": "Lookup Domain",
+  "Looks up a domain: whether it is registered and which DNS records it has.": "Looks up a domain: whether it is registered and which DNS records it has.",
+  "Domain": "Domain",
+  "The domain to look up, such as example.com.": "The domain to look up, such as example.com."
+}
