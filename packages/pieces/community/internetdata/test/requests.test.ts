@@ -45,6 +45,14 @@ describe('lookup ip', () => {
     await expect(lookupIp(API_KEY, 'nope')).rejects.toThrow('InternetData answered 400: not a valid IP address, AS number or domain');
   });
 
+  test('an empty value fails the step before any request, naming what is missing', async () => {
+    const seen = stubFetch(() => ({ body: FULL }));
+    await expect(lookupIp(API_KEY, ' ')).rejects.toThrow('The IP address is empty.');
+    await expect(lookupAsn(API_KEY, '')).rejects.toThrow('The AS number is empty.');
+    await expect(lookupDomain(API_KEY, '')).rejects.toThrow('The domain is empty.');
+    expect(seen).toEqual([]);
+  });
+
   test('an answer past the quota fails the step rather than passing on the basics', async () => {
     stubFetch(() => ({ body: { ...BASICS, cap_reached: true } }));
     await expect(lookupIp(API_KEY, '185.220.101.1')).rejects.toThrow(CAPPED);
