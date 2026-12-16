@@ -4895,7 +4895,7 @@
     },
     "packages/pieces/community/internetdata": {
       "name": "@activepieces/piece-internetdata",
-      "version": "0.0.1",
+      "version": "0.0.4",
       "dependencies": {
         "@activepieces/core-piece-types": "workspace:*",
         "@activepieces/core-utils": "workspace:*",
